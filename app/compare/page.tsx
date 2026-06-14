@@ -26,7 +26,7 @@ export default async function ComparePage() {
     getCachedExchangeRates(),
   ])
   return (
-    <div className="container mx-auto max-w-7xl px-4 py-10 sm:px-6 lg:px-8">
+    <div className="container mx-auto max-w-[1440px] px-4 py-10 sm:px-6 lg:px-8">
       {/* Page Header */}
       <div className="mb-8 flex flex-col justify-between gap-4 md:flex-row md:items-end">
         <div>
