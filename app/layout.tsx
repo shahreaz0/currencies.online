@@ -10,7 +10,8 @@ import { ThemeProvider } from "@/components/theme-provider"
 import { cn } from "@/lib/utils"
 
 export const metadata: Metadata = {
-  title: "Currencies.online | World's Currency Directory & Exchange Rates Database",
+  title:
+    "Currencies.online | World's Currency Directory & Exchange Rates Database",
   description:
     "Search any country's official currency, currency code, symbol, and live exchange rates. Your ultimate world currency directory and exchange rate database.",
   metadataBase: new URL("https://currencies.online"),
