@@ -5,6 +5,7 @@ import Link from "next/link"
 import { useState } from "react"
 import { Button } from "@/components/ui/button"
 import { Card, CardContent } from "@/components/ui/card"
+import { cn } from "@/lib/utils"
 
 interface CurrencyPair {
   label: string
@@ -375,9 +376,6 @@ const getFlag = (code: string) => {
 export function PopularPairs() {
   const [isExpanded, setIsExpanded] = useState(false)
 
-  // Show first 16 pairs by default
-  const visiblePairs = isExpanded ? POPULAR_PAIRS : POPULAR_PAIRS.slice(0, 16)
-
   return (
     <section className="mx-auto w-full max-w-[1440px] px-4 py-8 sm:px-6 lg:px-8">
       <div className="mb-8 flex flex-col justify-between sm:flex-row sm:items-end">
@@ -394,11 +392,16 @@ export function PopularPairs() {
       </div>
 
       <div className="grid grid-cols-2 gap-3 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-8">
-        {visiblePairs.map((pair) => {
+        {POPULAR_PAIRS.map((pair, index) => {
           const fromFlag = getFlag(pair.from)
           const toFlag = getFlag(pair.to)
+          const isHidden = !isExpanded && index >= 16
           return (
-            <Link key={pair.label} href={pair.href} className="group block">
+            <Link
+              key={pair.label}
+              href={pair.href}
+              className={cn("group block", isHidden && "hidden")}
+            >
               <Card className="h-full border border-border bg-card/40 transition-all duration-300 hover:border-primary/20 hover:bg-card hover:shadow-md">
                 <CardContent className="flex h-full flex-col items-center justify-center gap-2 p-3 text-center">
                   <div className="flex items-center justify-center gap-1">

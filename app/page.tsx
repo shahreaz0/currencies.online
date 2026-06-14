@@ -1,3 +1,4 @@
+import type { Metadata } from "next"
 import { Adsense } from "@/app/_components/adsense"
 import { BrowseRegions } from "@/app/_components/browse-regions"
 import { CurrencyFacts } from "@/app/_components/currency-facts"
@@ -8,6 +9,15 @@ import { LatestRates } from "@/app/_components/latest-rates"
 import { PopularCurrencies } from "@/app/_components/popular-currencies"
 import { PopularPairs } from "@/app/_components/popular-pairs"
 import { getCachedCountries, getCachedCurrencies } from "@/lib/data-cache"
+
+export const metadata: Metadata = {
+  title: "Currencies.online | World's Currency Directory & Exchange Rates Database",
+  description:
+    "Search any country's official currency, currency code, symbol, and live exchange rates. Your ultimate world currency directory and exchange rate database.",
+  alternates: {
+    canonical: "https://currencies.online",
+  },
+}
 
 export default async function Home() {
   const [countries, currencies] = await Promise.all([

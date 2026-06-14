@@ -1,3 +1,4 @@
+import type { Metadata } from "next"
 import { Geist, Geist_Mono } from "next/font/google"
 import { NuqsAdapter } from "nuqs/adapters/next/app"
 
@@ -7,6 +8,13 @@ import { Header } from "@/app/_components/header"
 import { MobileNav } from "@/app/_components/mobile-nav"
 import { ThemeProvider } from "@/components/theme-provider"
 import { cn } from "@/lib/utils"
+
+export const metadata: Metadata = {
+  title: "Currencies.online | World's Currency Directory & Exchange Rates Database",
+  description:
+    "Search any country's official currency, currency code, symbol, and live exchange rates. Your ultimate world currency directory and exchange rate database.",
+  metadataBase: new URL("https://currencies.online"),
+}
 
 const geist = Geist({ subsets: ["latin"], variable: "--font-sans" })
 
