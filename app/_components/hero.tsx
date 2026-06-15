@@ -299,7 +299,7 @@ export function Hero({ initialCountries, initialCurrencies }: HeroProps) {
         ))}
       </div>
 
-      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div className="mx-auto max-w-[1440px] px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 items-center gap-8 lg:grid-cols-5">
           {/* Left Column: Headline and Search */}
           <div className="space-y-5 text-left lg:col-span-3">

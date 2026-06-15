@@ -60,7 +60,7 @@ export default async function CurrencyPage(props: PageProps<"/currency/[id]">) {
   )
 
   return (
-    <div className="container mx-auto max-w-7xl px-4 py-10 sm:px-6 lg:px-8">
+    <div className="container mx-auto max-w-[1440px] px-4 py-10 sm:px-6 lg:px-8">
       {/* Top Banner */}
       <div className="mb-8">
         <Adsense slot="currency-detail-top" format="horizontal" />

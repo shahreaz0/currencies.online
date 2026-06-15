@@ -104,7 +104,7 @@ const socials = [
 export function Footer() {
   return (
     <footer className="border-slate-800 border-t bg-[#0c1f38] text-slate-300">
-      <div className="container mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8 lg:py-16">
+      <div className="container mx-auto max-w-[1440px] px-4 py-12 sm:px-6 lg:px-8 lg:py-16">
         <div className="grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-6 xl:gap-12">
           {/* Column 1: Brand Info & Socials */}
           <div className="space-y-6 lg:col-span-2">
