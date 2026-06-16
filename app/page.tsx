@@ -36,30 +36,30 @@ export default async function Home() {
         <Adsense slot="home-top-banner" format="horizontal" />
       </div>
 
-      {/* 3. Popular Currency Section */}
+      {/* 3. Navigation Features Cards */}
+      <FeaturesCards />
+
+      {/* 4. Popular Currency Section */}
       <PopularCurrencies />
 
-      {/* 4. Live Exchange Rates Section */}
+      {/* 5. Live Exchange Rates Section */}
       <LatestRates />
 
-      {/* 5. Adsense Bottom Spot */}
+      {/* 6. Adsense Bottom Spot */}
       <div className="container mx-auto max-w-[1440px] px-4 sm:px-6 lg:px-8">
         <Adsense slot="home-bottom-banner" format="horizontal" />
       </div>
 
-      {/* 5.1. Most Popular Currency Pairs Section */}
+      {/* 7. Most Popular Currency Pairs Section */}
       <PopularPairs />
 
-      {/* 5.2. 8 Common Currency Exchange Mistakes to Avoid Section */}
+      {/* 8. 8 Common Currency Exchange Mistakes to Avoid Section */}
       <ExchangeMistakes />
 
-      {/* 5.3. 8 Fascinating Currency Facts Section */}
+      {/* 9. 8 Fascinating Currency Facts Section */}
       <CurrencyFacts />
 
-      {/* 6. Navigation Features Cards */}
-      <FeaturesCards />
-
-      {/* 7. Browse Countries by Region Section */}
+      {/* 10. Browse Countries by Region Section */}
       <BrowseRegions />
     </div>
   )

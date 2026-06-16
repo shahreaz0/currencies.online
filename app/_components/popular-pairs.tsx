@@ -395,7 +395,7 @@ export function PopularPairs() {
         {POPULAR_PAIRS.map((pair, index) => {
           const fromFlag = getFlag(pair.from)
           const toFlag = getFlag(pair.to)
-          const isHidden = !isExpanded && index >= 16
+          const isHidden = !isExpanded && index >= 32
           return (
             <Link
               key={pair.label}
